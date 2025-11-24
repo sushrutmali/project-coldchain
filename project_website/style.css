@@ -1,0 +1,40 @@
+
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  transition: background .3s, color .3s;
+}
+
+.light { background: #f2f4f7; color: #111; }
+.dark { background: #0d0f12; color: #eee; }
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.subtitle { color: #5b6b7f; }
+
+.card {
+  background: #fff;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.dark .card { background: #1a1d22; }
+
+h2 { color: #2f8cff; }
+
+.toggle-btn {
+  position: fixed; right: 20px; top: 20px;
+  padding: 10px 14px; border: none; cursor: pointer;
+  background: #2f8cff; color: white; border-radius: 6px;
+}
+
+.download {
+  padding: 10px 16px; background: #2f8cff;
+  color: #fff; border-radius: 8px; text-decoration: none;
+}

@@ -1,0 +1,6 @@
+
+const btn = document.getElementById("toggle");
+btn.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+  document.body.classList.toggle("light");
+});
